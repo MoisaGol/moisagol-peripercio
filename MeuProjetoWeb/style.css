@@ -1,0 +1,140 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background: linear-gradient(135deg, #6C63FF, #FC00FF, #00DBDE);
+  background-size: 400% 400%;
+  animation: gradientBg 15s ease infinite;
+  color: #fff;
+  min-height: 100vh;
+}
+
+@keyframes gradientBg {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+header {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  background-color: rgba(0,0,0,0.4);
+  backdrop-filter: blur(8px);
+}
+
+.autor {
+  display: flex;
+  align-items: center;
+}
+
+.autor img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin-right: 15px;
+  border: 2px solid #fff;
+  object-fit: cover;
+}
+
+.autor span {
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.container {
+  max-width: 400px;
+  margin: 60px auto;
+  background-color: rgba(0,0,0,0.25);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+
+h1, h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+input[type="text"], input[type="email"], input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  font-size: 16px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(90deg, #FC00FF, #6C63FF);
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #6C63FF, #FC00FF);
+  transform: translateY(-3px);
+}
+
+/* Responsividade */
+
+@media (max-width: 600px) {
+  .container {
+    margin: 30px 20px;
+    padding: 20px;
+  }
+
+  .autor img {
+    width: 50px;
+    height: 50px;
+    margin-right: 10px;
+  }
+
+  .autor span {
+    font-size: 18px;
+  }
+}
+
+.layout-dashboard {
+  max-width: 800px;
+  margin: 40px auto;
+  background-color: rgba(0,0,0,0.25);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+
+.navbar {
+  margin-bottom: 20px;
+}
+
+.task-list {
+  list-style: none;
+}
+
+.task-list li {
+  background-color: rgba(255,255,255,0.1);
+  margin-bottom: 10px;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.task-list li:hover {
+  background-color: rgba(255,255,255,0.2);
+}
+
